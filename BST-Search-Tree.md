@@ -34,3 +34,18 @@ Each node stores some information including a unique key values and perhaps some
 - insert: a key value
 - traversal: of the tree
 - remove: a key value from the tree
+
+## Advantages and Disadvantages
+**Advantages**
+- Fast search
+- Fast Insert
+- Relatively fast removal
+
+**Disadvantages**
+- Complex
+- Recursion may be costly
+- Speed depends on tree balance
+- Storage off addresses of the two children costs memory
+
+## Code
+https://github.com/PhiHuyHoang/CompenhensiveExam/tree/master/BST-BinarySearchTree
