@@ -25,3 +25,12 @@ Each node stores some information including a unique key values and perhaps some
 - All key in n's left subtree are less than the key in n.
 - All key in n's right subtree are greater than key in n.
 
+**Example:**
+
+![](https://github.com/PhiHuyHoang/CompenhensiveExam/blob/master/BST-BinarySearchTree/BSTExamples.PNG)
+
+## BST Operations:
+- lookup: determine whether a key value is in the tree
+- insert: a key value
+- traversal: of the tree
+- remove: a key value from the tree
