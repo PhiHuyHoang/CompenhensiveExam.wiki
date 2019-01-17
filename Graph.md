@@ -1,5 +1,6 @@
 # Graph
 ## Directed Graph
+![](https://computersciencewiki.org/images/c/c6/Directed_graph.png)
 A sequence of nodes(v0,v1,..vn) 
 - **u-v path**: if u= v0 and v=vn moreover for all 0<=i<i+1<=n(vi,vi+1) is an edge. (0,1)
 - **loop**: if u = v and there exits a (u,u) edge then u-u path is loop. (0,0)
@@ -11,6 +12,7 @@ A sequence of nodes(v0,v1,..vn)
 - **acyclic** is a graph when it contains no cycle.
 - **If there exists a path between 2 nodes then there must exist an acyclic path as well since any cycle of the path may be substituted by one node**
 ## Undirected Graph
+![](https://www.e-education.psu.edu/geog597i_02/sites/www.e-education.psu.edu.geog597i_02/files/Lesson8/Geog597i_Lesson8_directedgraph.jpg)
 - An edge (u,v) is not an ordered pair but a set {u,v}
 - if (u,v) is an edge we sall that u,v are **neighbours**.
 - Cycle we want only simple cycles. simpel cycle is defined as a path of length >= 3.
