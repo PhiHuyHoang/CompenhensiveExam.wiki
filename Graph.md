@@ -1,6 +1,7 @@
 # Graph
 ## Directed Graph
 ![](https://computersciencewiki.org/images/c/c6/Directed_graph.png)
+
 A sequence of nodes(v0,v1,..vn) 
 - **u-v path**: if u= v0 and v=vn moreover for all 0<=i<i+1<=n(vi,vi+1) is an edge. (0,1)
 - **loop**: if u = v and there exits a (u,u) edge then u-u path is loop. (0,0)
